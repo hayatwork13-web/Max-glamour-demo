@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Libre Baskerville", Georgia, serif;
+  --font-sans: "Montserrat", system-ui, sans-serif;
+  --color-accent: #B76E79;
+  --color-accent-hover: #9E5B65;
+  --color-cream: #F8F4F2;
+  --color-dark: #2D2D2D;
+  --color-blush: #E8CFCF;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--font-dark);
+  background-color: #FFFFFF;
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+/* Custom animations and smooth scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom luxury glass effect */
+.glass-nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(183, 110, 121, 0.1);
+}
+
+.gold-gradient-text {
+  background: linear-gradient(135deg, #B76E79 0%, #D4AF37 50%, #B76E79 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #B76E79 0%, #E8CFCF 100%);
+}
+

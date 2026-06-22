@@ -1,0 +1,6 @@
+{
+  "name": "Max Glamour Beauty Salon",
+  "description": "Premium luxury beauty salon and professional beauty training academy in Hyderabad, Sindh, Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

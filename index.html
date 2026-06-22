@@ -1,0 +1,1176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Max Glamour Beauty Salon & Training Centre | Hyderabad</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/index.css" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body class="bg-white text-[#2D2D2D] font-sans antialiased selection:bg-[#E8CFCF] selection:text-[#2D2D2D]">
+
+    <!-- 1. TOP ANNOUNCEMENT BAR -->
+    <div class="bg-[#F8F4F2] border-b border-[#B76E79]/10 py-2.5 px-4 text-xs tracking-wider uppercase">
+      <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+        <div class="flex items-center gap-4 text-gray-600">
+          <span class="flex items-center gap-1.5">
+            <svg class="h-3.5 w-3.5 text-[#B76E79]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            +92 313 0319634
+          </span>
+          <span class="hidden md:flex items-center gap-1.5">
+            <svg class="h-3.5 w-3.5 text-[#B76E79]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            Hyderabad, Sindh, Pakistan
+          </span>
+        </div>
+        <div class="flex items-center gap-3">
+          <div id="status-dot" class="h-2 w-2 rounded-full bg-emerald-500"></div>
+          <span id="operating-status" class="text-gray-600 font-medium">Loading status...</span>
+          <span class="text-gray-300">|</span>
+          <span class="text-[#B76E79] font-medium">★ 4.9 Rating (233+ Reviews)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 2. LUXURY FLOATING NAVIGATION HEADER -->
+    <header class="sticky top-0 z-50 luxury-header bg-white/95 backdrop-blur-md transition-all duration-300">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+        <!-- Brand Title & Subtitle -->
+        <a href="#" class="flex flex-col">
+          <span class="text-lg sm:text-xl font-bold tracking-widest font-serif gold-text uppercase leading-tight">Max Glamour</span>
+          <span class="text-[9px] uppercase tracking-[0.25em] text-gray-500 font-light">Beauty Salon & Academy</span>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-gray-700 tracking-wide">
+          <a href="#about" class="hover:text-[#B76E79] transition-colors">About Us</a>
+          <a href="#services" class="hover:text-[#B76E79] transition-colors">Salon Services</a>
+          <a href="#academy" class="hover:text-[#B76E79] transition-colors">Academy</a>
+          <a href="#why-us" class="hover:text-[#B76E79] transition-colors">Why Choose Us</a>
+          <a href="#gallery" class="hover:text-[#B76E79] transition-colors">Gallery</a>
+          <a href="#testimonials" class="hover:text-[#B76E79] transition-colors">Reviews</a>
+          <a href="#consultation" class="hover:text-[#B76E79] transition-colors">AI Advisor</a>
+          <a href="#contact" class="hover:text-[#B76E79] transition-colors">Contact</a>
+        </nav>
+
+        <!-- Call to Action -->
+        <div class="hidden sm:flex items-center gap-4">
+          <a href="https://wa.me/923130319634?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider btn-accent shadow-sm">
+            Book Appointment
+          </a>
+        </div>
+
+        <!-- Mobile Toggle Button -->
+        <button id="mobile-menu-btn" class="lg:hidden p-2 text-gray-600 focus:outline-none" aria-label="Toggle Menu">
+          <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Mobile Dropdown Navigation -->
+      <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 px-4 py-4 space-y-3 shadow-lg">
+        <a href="#about" class="block py-2 text-sm text-gray-700 hover:text-[#B76E79]">About Us</a>
+        <a href="#services" class="block py-2 text-sm text-gray-700 hover:text-[#B76E79]">Salon Services</a>
+        <a href="#academy" class="block py-2 text-sm text-gray-700 hover:text-[#B76E79]">Academy Training</a>
+        <a href="#why-us" class="block py-2 text-sm text-gray-700 hover:text-[#B76E79]">Why Choose Us</a>
+        <a href="#gallery" class="block py-2 text-sm text-gray-700 hover:text-[#B76E79]">Visual Gallery</a>
+        <a href="#testimonials" class="block py-2 text-sm text-gray-700 hover:text-[#B76E79]">Happy Reviews</a>
+        <a href="#consultation" class="block py-2 text-sm text-gray-700 hover:text-[#B76E79]">Beauty Advisor Quiz</a>
+        <a href="#contact" class="block py-2 text-sm text-gray-700 hover:text-[#B76E79]">Contact us</a>
+        <a href="https://wa.me/923130319634?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener noreferrer" class="block text-center py-2.5 rounded-full text-xs font-semibold bg-[#B76E79] text-white uppercase tracking-wider">
+          Book Appointment via WhatsApp
+        </a>
+      </div>
+    </header>
+
+    <!-- 3. HERO SECTION -->
+    <section class="relative bg-white pt-6 pb-20 lg:pt-12 lg:pb-32 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+          
+          <!-- Column 1: Copywriting Text Links -->
+          <div class="lg:col-span-6 space-y-6">
+            <span class="inline-block px-3 py-1 bg-[#F8F4F2] text-[#B76E79] border border-[#B76E79]/20 rounded-full text-xs font-semibold uppercase tracking-widest">
+              Hyderabad's Premium Salon & Institute
+            </span>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-serif text-[#2D2D2D] leading-[1.12] font-semibold">
+              Transform Your Beauty <br>
+              <span class="italic text-[#B76E79] font-normal">With Professional</span> <br>
+              Salon Services
+            </h1>
+            <p class="text-gray-600 text-base sm:text-lg max-w-xl leading-relaxed">
+              Premium salon treatments, master makeup artistry, intensive hair repairs, dermal skincare solutions, and authorized beauty certificate training programs in Hyderabad, Sindh.
+            </p>
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <a href="#contact" class="px-7 py-3.5 rounded-full text-sm font-semibold uppercase tracking-wider btn-accent shadow-lg shadow-[#B76E79]/15">
+                Book Appointment
+              </a>
+              <a href="https://wa.me/923130319634?text=Hello%2C%20I%20would%20like%20to%20book%20an%20appointment" target="_blank" rel="noopener noreferrer" class="px-7 py-3.5 rounded-full text-sm font-semibold uppercase tracking-wider btn-secondary border-gray-300 flex items-center justify-center gap-2">
+                <svg class="h-4 w-4 text-emerald-500 fill-emerald-500" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.1 1.452 4.677 1.453 5.385.002 9.765-4.379 9.768-9.769.002-2.613-1.015-5.068-2.862-6.916C16.386 2.074 13.938 1.055 11.998 1.055a9.76 9.76 0 0 0-9.762 9.77c-.001 1.637.428 3.232 1.246 4.646L2.481 21.5l6.166-1.617zM17.7 14.86c-.31-.155-1.83-.9-2.11-.998-.28-.1-.484-.154-.69.155-.2.31-.79.998-.97 1.201-.18.2-.36.227-.67.072-1.04-.52-1.74-.92-2.42-2.1-.18-.31.18-.288.514-.954.057-.11.026-.206-.013-.284-.04-.078-.39-.938-.532-1.282-.14-.338-.282-.292-.39-.292-.1-.005-.21-.005-.32-.005-.11 0-.294.04-.447.206-.154.165-.588.574-.588 1.402 0 .828.6 1.622.684 1.737.083.115 1.185 1.81 2.87 2.535.4.173.715.276.96.353.402.128.767.11 1.055.067.32-.048.995-.407 1.135-.8.14-.393.14-.73.1-.8-.04-.07-.16-.113-.47-.27z"/></svg>
+                Chat on WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Column 2: Visual Frame -->
+          <div class="lg:col-span-6 relative">
+            <div class="absolute -inset-1.5 rounded-3xl bg-[#B76E79]/10 blur-xl"></div>
+            <div class="relative grid grid-cols-12 gap-4">
+              <!-- Replacable premium high resolution image -->
+              <!-- Replace with client's actual image after approval -->
+              <div class="col-span-8 zoom-img-container rounded-2xl h-[350px] sm:h-[450px] w-full shadow-lg shadow-gray-200">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Luxury Bridal Makeup Model Artistry by Max Glamour" referrerPolicy="no-referrer">
+              </div>
+              <div class="col-span-4 flex flex-col gap-4">
+                <!-- Replace with client's actual image after approval -->
+                <div class="zoom-img-container rounded-2xl h-[165px] sm:h-[215px] shadow-md shadow-gray-200">
+                  <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Max Glamour Luxury Beauty Salon Interior" referrerPolicy="no-referrer">
+                </div>
+                <!-- Replace with client's actual image after approval -->
+                <div class="zoom-img-container rounded-2xl h-[165px] sm:h-[215px] shadow-md shadow-gray-200">
+                  <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Certified Hair Artistry" referrerPolicy="no-referrer">
+                </div>
+              </div>
+            </div>
+            
+            <!-- Real-time metrics badge -->
+            <div class="absolute -bottom-6 -left-4 sm:left-4 bg-white border border-[#B76E79]/20 p-4 rounded-xl flex items-center gap-3 shadow-xl max-w-xs">
+              <div class="h-10 w-10 rounded-full bg-[#F8F4F2] flex items-center justify-center text-[#B76E79]">
+                <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
+              </div>
+              <div>
+                <p class="text-xs text-gray-500 font-medium">Hyderabad's Top-Rated</p>
+                <h4 class="font-bold text-sm text-[#2D2D2D]">4.9 Stars (233+ Reviews)</h4>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ABOUT US SECTION -->
+    <section id="about" class="py-20 bg-[#F8F4F2]/60 border-y border-[#B76E79]/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+          
+          <!-- Column 1: Image -->
+          <!-- Replace with client's actual image after approval -->
+          <div class="zoom-img-container rounded-2xl h-[380px] sm:h-[480px] border border-[#B76E79]/10 shadow-lg shadow-[#B76E79]/5">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Certified Beauty Experts Training Course" referrerPolicy="no-referrer">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent flex items-end p-8">
+              <div class="text-white">
+                <span class="text-xs uppercase tracking-widest text-[#E8CFCF] font-semibold">Prestige & Quality</span>
+                <h3 class="font-serif text-2xl mt-1">Authorized Beauty Academy</h3>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Text Copywriting details -->
+          <div class="space-y-6">
+            <span class="text-[#B76E79] text-xs font-semibold uppercase tracking-widest block">About Our Prestige Studio</span>
+            <h2 class="text-3xl sm:text-4xl font-serif text-[#2D2D2D] font-bold leading-tight">
+              Where Luxury Esthetics Meets Elite Professional Education
+            </h2>
+            <p class="text-gray-600 leading-relaxed text-sm sm:text-base">
+              Max Glamour is Hyderabad's leading high-end beauty sanctuary and state-licensed training academy. Co-founded as a standard-setting business, we focus on world-class personal services, skin health, bridal excellence, and structured coaching.
+            </p>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              <div class="flex items-start gap-3">
+                <div class="p-1 rounded-full bg-[#E8CFCF]/50 text-[#B76E79] mt-0.5">
+                  <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-sm text-[#2D2D2D]">Experienced Professionals</h4>
+                  <p class="text-xs text-gray-500">Mentorship from senior makeup artists and aesthetics experts.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="p-1 rounded-full bg-[#E8CFCF]/50 text-[#B76E79] mt-0.5">
+                  <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-sm text-[#2D2D2D]">Premium Branded Products</h4>
+                  <p class="text-xs text-gray-500">Using standard Huda Beauty, MAC, and clinical skin grades.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="p-1 rounded-full bg-[#E8CFCF]/50 text-[#B76E79] mt-0.5">
+                  <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-sm text-[#2D2D2D]">Modern Techniques</h4>
+                  <p class="text-xs text-gray-500">Airbrush finishing, peptide-locking facials, and structured styling.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <div class="p-1 rounded-full bg-[#E8CFCF]/50 text-[#B76E79] mt-0.5">
+                  <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="3"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+                </div>
+                <div>
+                  <h4 class="font-semibold text-sm text-[#2D2D2D]">Accredited Beauty Education</h4>
+                  <p class="text-xs text-gray-500 font-medium text-[#B76E79]">Career-ready certification for budding salon entrepreneurs.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-[#B76E79]/10 flex flex-wrap items-center gap-6">
+              <div>
+                <span class="block text-3xl font-serif font-bold text-[#B76E79]">233+</span>
+                <span class="text-xs text-gray-500 uppercase tracking-wider font-semibold">Verified Client Reviews</span>
+              </div>
+              <div class="h-8 w-[1px] bg-gray-200"></div>
+              <div>
+                <span class="block text-3xl font-serif font-bold text-[#B76E79]">4.9</span>
+                <span class="text-xs text-text-gray-500 uppercase tracking-wider font-semibold">Google Star Rating</span>
+              </div>
+              <div class="h-8 w-[1px] bg-gray-200"></div>
+              <div>
+                <span class="block text-3xl font-serif font-bold text-[#B76E79]">100%</span>
+                <span class="text-xs text-gray-500 uppercase tracking-wider font-semibold">Hygienic Execution Guarantee</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SERVICES SECTION -->
+    <section id="services" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto space-y-3 mb-12">
+          <span class="text-[#B76E79] text-xs font-semibold uppercase tracking-widest block">Signature Salon Experiences</span>
+          <h2 class="text-3xl sm:text-4xl font-serif text-[#2D2D2D] font-bold">Incomparable Premium Salon Treatments</h2>
+          <div class="h-[1px] w-14 bg-[#B76E79] mx-auto mt-2"></div>
+          <p class="text-sm text-gray-500">Choose from our curated high-end rituals. Each appointment includes complete customization to suit your skin type and styling preferences.</p>
+        </div>
+
+        <!-- Filter Tab Buttons -->
+        <div class="flex flex-wrap justify-center items-center gap-2 mb-10 overflow-x-auto pb-2">
+          <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider border tab-active" data-category="all">
+            All Services
+          </button>
+          <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider border border-gray-200 text-gray-600 hover:bg-gray-50" data-category="makeup">
+            Makeup Artistry
+          </button>
+          <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider border border-gray-200 text-gray-600 hover:bg-gray-50" data-category="hair">
+            Hair Care & Treatments
+          </button>
+          <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider border border-gray-200 text-gray-600 hover:bg-gray-50" data-category="facial">
+            Facial & Skincare
+          </button>
+          <button class="filter-btn px-5 py-2 rounded-full text-xs font-semibold uppercase tracking-wider border border-gray-200 text-gray-600 hover:bg-gray-50" data-category="nails">
+            Manicure & Pedicure
+          </button>
+        </div>
+
+        <!-- Service Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          
+          <!-- Bridal Makeup -->
+          <div class="luxury-card rounded-2xl overflow-hidden flex flex-col h-full service-card" data-category="makeup">
+            <!-- Replace with client's actual image after approval -->
+            <div class="zoom-img-container h-48 w-full bg-cream">
+              <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Royal Bridal Makeup" referrerPolicy="no-referrer">
+              <span class="absolute top-3 left-3 bg-[#B76E79] text-white text-[10px] uppercase font-bold tracking-widest px-2.5 py-1 rounded">Luxury Elite</span>
+            </div>
+            <div class="p-5 flex flex-col flex-grow justify-between space-y-4">
+              <div class="space-y-1">
+                <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">Royal Bridal Makeup</h3>
+                <p class="text-xs text-gray-500 h-10 overflow-hidden leading-relaxed">Complete bridal transformation. Premium waterproofing lock, luxury eyelash contouring, dupatta/jewelry setting, and high-shine contouring.</p>
+              </div>
+              <div class="flex justify-between items-center pt-2 border-t border-gray-100 text-xs text-gray-500 font-medium">
+                <span>Duration: 180 Min</span>
+                <span class="text-[#B76E79] font-bold">Premium Rate</span>
+              </div>
+              <a href="https://wa.me/923130319634?text=Hello%20Max%20Glamour!%20I%20would%20like%20to%20book%20a%20Royal%20Bridal%20Makeup%20appointment." target="_blank" rel="noopener noreferrer" class="block text-center py-2.5 rounded-xl border border-[#B76E79]/20 text-xs font-semibold text-[#B76E79] hover:bg-[#B76E79] hover:text-white hover:border-[#B76E79] transition-all">
+                Inquire on WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Party Makeup -->
+          <div class="luxury-card rounded-2xl overflow-hidden flex flex-col h-full service-card" data-category="makeup">
+            <!-- Replace with client's actual image after approval -->
+            <div class="zoom-img-container h-48 w-full bg-cream">
+              <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Flawless Party Makeup" referrerPolicy="no-referrer">
+            </div>
+            <div class="p-5 flex flex-col flex-grow justify-between space-y-4">
+              <div class="space-y-1">
+                <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">Signature Party Makeup</h3>
+                <p class="text-xs text-gray-500 h-10 overflow-hidden leading-relaxed">Elegant soft glow base, shimmering cut-crease eyes, lashes setting, and detailed matte or glossy lips perfectly styled for HD cameras.</p>
+              </div>
+              <div class="flex justify-between items-center pt-2 border-t border-gray-100 text-xs text-gray-500 font-medium">
+                <span>Duration: 60 Min</span>
+                <span class="text-[#B76E79] font-bold">RS. 4,500</span>
+              </div>
+              <a href="https://wa.me/923130319634?text=Hello%20Max%20Glamour!%20I%20would%20like%20to%20book%20a%20Signature%20Party%20Makeup%20appointment." target="_blank" rel="noopener noreferrer" class="block text-center py-2.5 rounded-xl border border-[#B76E79]/20 text-xs font-semibold text-[#B76E79] hover:bg-[#B76E79] hover:text-white hover:border-[#B76E79] transition-all">
+                Book Service Slot
+              </a>
+            </div>
+          </div>
+
+          <!-- Hair Styling -->
+          <div class="luxury-card rounded-2xl overflow-hidden flex flex-col h-full service-card" data-category="hair">
+            <!-- Replace with client's actual image after approval -->
+            <div class="zoom-img-container h-48 w-full bg-cream">
+              <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Couture Hair Styling" referrerPolicy="no-referrer">
+            </div>
+            <div class="p-5 flex flex-col flex-grow justify-between space-y-4">
+              <div class="space-y-1">
+                <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">Couture Hair Styling</h3>
+                <p class="text-xs text-gray-500 h-10 overflow-hidden leading-relaxed">Hollywood bouncy waves, sophisticated textured updos, messy braid styles, or intricate mess-free traditional bridal hair settings.</p>
+              </div>
+              <div class="flex justify-between items-center pt-2 border-t border-gray-100 text-xs text-gray-500 font-medium">
+                <span>Duration: 45 Min</span>
+                <span class="text-[#B76E79] font-bold">RS. 2,000 - 3,500</span>
+              </div>
+              <a href="https://wa.me/923130319634?text=Hello%20Max%20Glamour!%20I%20would%20like%20to%20book%20a%20Couture%20Hair%20Styling%20appointment." target="_blank" rel="noopener noreferrer" class="block text-center py-2.5 rounded-xl border border-[#B76E79]/20 text-xs font-semibold text-[#B76E79] hover:bg-[#B76E79] hover:text-white hover:border-[#B76E79] transition-all">
+                Secure Slot Now
+              </a>
+            </div>
+          </div>
+
+          <!-- Hair Treatments -->
+          <div class="luxury-card rounded-2xl overflow-hidden flex flex-col h-full service-card" data-category="hair">
+            <!-- Replace with client's actual image after approval -->
+            <div class="zoom-img-container h-48 w-full bg-cream">
+              <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Intense Keratin & Botox Treatment" referrerPolicy="no-referrer">
+              <span class="absolute top-3 left-3 bg-[#E8CFCF] text-[#B76E79] text-[10px] uppercase font-bold tracking-widest px-2.5 py-1 rounded">Salon Favorite</span>
+            </div>
+            <div class="p-5 flex flex-col flex-grow justify-between space-y-4">
+              <div class="space-y-1">
+                <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">Olaplex & Hair Botox Restoration</h3>
+                <p class="text-xs text-gray-500 h-10 overflow-hidden leading-relaxed">Advanced protein integration targeting dull, frizzy or thermally damaged hair. Reorganizes disulfide molecular bonds to add unmatched heavy sleek shine.</p>
+              </div>
+              <div class="flex justify-between items-center pt-2 border-t border-gray-100 text-xs text-gray-500 font-medium">
+                <span>Duration: 120 Min</span>
+                <span class="text-[#B76E79] font-bold">RS. 8,500+</span>
+              </div>
+              <a href="https://wa.me/923130319634?text=Hello%20Max%20Glamour!%20I%20would%20like%20to%20book%20an%20Olaplex%20or%20Hair%20Botox%20Treatment." target="_blank" rel="noopener noreferrer" class="block text-center py-2.5 rounded-xl border border-[#B76E79]/20 text-xs font-semibold text-[#B76E79] hover:bg-[#B76E79] hover:text-white hover:border-[#B76E79] transition-all">
+                Inquire Rates
+              </a>
+            </div>
+          </div>
+
+          <!-- Facial Treatments -->
+          <div class="luxury-card rounded-2xl overflow-hidden flex flex-col h-full service-card" data-category="facial">
+            <!-- Replace with client's actual image after approval -->
+            <div class="zoom-img-container h-48 w-full bg-cream">
+              <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Advanced Clinical HydraFacial" referrerPolicy="no-referrer">
+            </div>
+            <div class="p-5 flex flex-col flex-grow justify-between space-y-4">
+              <div class="space-y-1">
+                <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">7-Step Advanced Clinical HydraFacial</h3>
+                <p class="text-xs text-gray-500 h-10 overflow-hidden leading-relaxed">Deep dynamic suction extraction, chemical lactic-peel exfoliation, peptide micro-infusion, micro-current tightening and oxygen glow therapies.</p>
+              </div>
+              <div class="flex justify-between items-center pt-2 border-t border-gray-100 text-xs text-gray-500 font-medium">
+                <span>Duration: 75 Min</span>
+                <span class="text-[#B76E79] font-bold">RS. 6,500</span>
+              </div>
+              <a href="https://wa.me/923130319634?text=Hello%20Max%20Glamour!%20I%20would%20like%20to%20book%2520a%2520HydraFacial%2520Treatment." target="_blank" rel="noopener noreferrer" class="block text-center py-2.5 rounded-xl border border-[#B76E79]/20 text-xs font-semibold text-[#B76E79] hover:bg-[#B76E79] hover:text-white hover:border-[#B76E79] transition-all">
+                Reserve Skincare Session
+              </a>
+            </div>
+          </div>
+
+          <!-- Skin Care -->
+          <div class="luxury-card rounded-2xl overflow-hidden flex flex-col h-full service-card" data-category="facial">
+            <!-- Replace with client's actual image after approval -->
+            <div class="zoom-img-container h-48 w-full bg-cream">
+              <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Supreme Whitening & Herbal Glow Facial" referrerPolicy="no-referrer">
+            </div>
+            <div class="p-5 flex flex-col flex-grow justify-between space-y-4">
+              <div class="space-y-1">
+                <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">Organic Whitening & Herbal Glow</h3>
+                <p class="text-xs text-gray-500 h-10 overflow-hidden leading-relaxed">Infused with premium botanical essences and enzyme peeling agents to relieve hyperpigmentation, brighten complexions, and lock in long-lasting glow.</p>
+              </div>
+              <div class="flex justify-between items-center pt-2 border-t border-gray-100 text-xs text-gray-500 font-medium">
+                <span>Duration: 50 Min</span>
+                <span class="text-[#B76E79] font-bold">RS. 3,500</span>
+              </div>
+              <a href="https://wa.me/923130319634?text=Hello%20Max%20Glamour!%20I%20would%20like%20to%20book%20an%20Organic%20Whitening%20Facial%20appointment." target="_blank" rel="noopener noreferrer" class="block text-center py-2.5 rounded-xl border border-[#B76E79]/20 text-xs font-semibold text-[#B76E79] hover:bg-[#B76E79] hover:text-white hover:border-[#B76E79] transition-all">
+                Book Luxury Care
+              </a>
+            </div>
+          </div>
+
+          <!-- Manicure & Pedicure -->
+          <div class="luxury-card rounded-2xl overflow-hidden flex flex-col h-full service-card" data-category="nails">
+            <!-- Replace with client's actual image after approval -->
+            <div class="zoom-img-container h-48 w-full bg-cream">
+              <img src="https://images.unsplash.com/photo-1604654894610-df4906b241af?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Paraffin Healing Pedicure" referrerPolicy="no-referrer">
+            </div>
+            <div class="p-5 flex flex-col flex-grow justify-between space-y-4">
+              <div class="space-y-1">
+                <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">Luxury Paraffin Therapy Hand/Feet</h3>
+                <p class="text-xs text-gray-500 h-10 overflow-hidden leading-relaxed">Relaxing herbal warm soak, high-performance exfoliation scrubs, complete cuticle cleaning, deep paraffin hot wax pack, and custom French polish styling.</p>
+              </div>
+              <div class="flex justify-between items-center pt-2 border-t border-gray-100 text-xs text-gray-500 font-medium">
+                <span>Duration: 70 Min</span>
+                <span class="text-[#B76E79] font-bold">RS. 3,500</span>
+              </div>
+              <a href="https://wa.me/923130319634?text=Hello%20Max%20Glamour!%20I%20would%20like%20to%20book%20a%20Luxury%20Manicure%20and%20Pedicure%20session." target="_blank" rel="noopener noreferrer" class="block text-center py-2.5 rounded-xl border border-[#B76E79]/20 text-xs font-semibold text-[#B76E79] hover:bg-[#B76E79] hover:text-white hover:border-[#B76E79] transition-all">
+                Secure Slot
+              </a>
+            </div>
+          </div>
+
+          <!-- Beauty Academy Professional Courses -->
+          <div class="luxury-card rounded-2xl overflow-hidden flex flex-col h-full service-card" data-category="nails">
+            <!-- Replace with client's actual image after approval -->
+            <div class="zoom-img-container h-48 w-full bg-cream">
+              <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Beauty Professional Academy Classes" referrerPolicy="no-referrer">
+              <span class="absolute top-3 left-3 bg-[#B76E79] text-white text-[10px] uppercase font-bold tracking-widest px-2.5 py-1 rounded">Academy Course</span>
+            </div>
+            <div class="p-5 flex flex-col flex-grow justify-between space-y-4">
+              <div class="space-y-1">
+                <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">Specialized Professional Courses</h3>
+                <p class="text-xs text-gray-500 h-10 overflow-hidden leading-relaxed">State-certified courses covering makeup theory, dynamic clinical aesthetics, advanced chemistry hair coloring, and professional certifications.</p>
+              </div>
+              <div class="flex justify-between items-center pt-2 border-t border-gray-100 text-xs text-gray-500 font-medium">
+                <span>Duration: 2 - 8 Weeks</span>
+                <span class="text-[#B76E79] font-bold">Inquire Fee</span>
+              </div>
+              <a href="#academy" class="block text-center py-2.5 rounded-xl border border-[#B76E79] bg-[#B76E79] text-white text-xs font-semibold hover:bg-[#9E5B65] transition-all">
+                Explore Academy Details
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. BEAUTY ACADEMY & TRAINING CENTER -->
+    <section id="academy" class="py-20 bg-[#F8F4F2]/50 border-t border-b border-[#B76E79]/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto space-y-3 mb-16">
+          <span class="text-[#B76E79] text-xs font-semibold uppercase tracking-widest block">Accredited Professional Education</span>
+          <h2 class="text-3xl sm:text-4xl font-serif text-[#2D2D2D] font-bold">Max Glamour Training Institute</h2>
+          <div class="h-[1px] w-14 bg-[#B76E79] mx-auto mt-2"></div>
+          <p class="text-sm text-gray-500">Unleash your beauty business dreams. Accelerate your salon skills under our certified instruction modules and launch your own independent venture.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Course Card 1 -->
+          <div class="bg-white rounded-2xl border border-[#B76E79]/10 hover:border-[#B76E79]/30 transition-all shadow-md hover:shadow-xl p-6 relative flex flex-col justify-between">
+            <span class="absolute top-4 right-4 bg-[#B76E79]/10 text-[#B76E79] text-[9.5px] uppercase font-bold tracking-widest px-2 py-0.5 rounded">6 Weeks Training</span>
+            <div class="space-y-4">
+              <div class="h-12 w-12 rounded-xl bg-[#F8F4F2] flex items-center justify-center text-[#B76E79] text-xl font-bold font-serif border border-[#B76E79]/20">01</div>
+              <h3 class="font-serif text-lg font-bold text-[#2D2D2D] border-b border-gray-100 pb-2">Professional Makeup Course</h3>
+              <p class="text-xs text-gray-400 font-medium">Become a sought-after professional Makeup Artist.</p>
+              <ul class="space-y-2 text-xs text-gray-600">
+                <li class="flex items-center gap-2"><svg class="h-3.5 w-3.5 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Complete bridal contouring, glow base & cut crease</li>
+                <li class="flex items-center gap-2"><svg class="h-3.5 w-3.5 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Live model product kit selection and color matching</li>
+                <li class="flex items-center gap-2"><svg class="h-3.5 w-3.5 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Dupatta styling setting, jewelry attachment, lash mapping</li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-gray-100">
+              <a href="https://wa.me/923130319634?text=Hello%20Max%20Glamour!%20I%20am%20interested%20in%20enrolling%20in%20your%20Professional%20Makeup%20Course." target="_blank" rel="noopener noreferrer" class="block text-center py-2.5 rounded-xl border border-[#B76E79]/20 text-xs font-semibold text-[#B76E79] hover:bg-[#B76E79] hover:text-white transition-all">
+                Inquire Enrollment Details
+              </a>
+            </div>
+          </div>
+
+          <!-- Course Card 2 -->
+          <div class="bg-white rounded-2xl border border-[#B76E79]/10 hover:border-[#B76E79]/30 transition-all shadow-md hover:shadow-xl p-6 relative flex flex-col justify-between">
+            <span class="absolute top-4 right-4 bg-[#B76E79]/10 text-[#B76E79] text-[9.5px] uppercase font-bold tracking-widest px-2 py-0.5 rounded">8 Weeks Training</span>
+            <div class="space-y-4">
+              <div class="h-12 w-12 rounded-xl bg-[#F8F4F2] flex items-center justify-center text-[#B76E79] text-xl font-bold font-serif border border-[#B76E79]/20">02</div>
+              <h3 class="font-serif text-lg font-bold text-[#2D2D2D] border-b border-gray-100 pb-2">Beauty Therapy Training</h3>
+              <p class="text-xs text-gray-400 font-medium">Master clinical skincare mechanics and salon aesthetics.</p>
+              <ul class="space-y-2 text-xs text-gray-600">
+                <li class="flex items-center gap-2"><svg class="h-3.5 w-3.5 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Clinical anatomy: skin typing, pH scales, and sebum diagnostics</li>
+                <li class="flex items-center gap-2"><svg class="h-3.5 w-3.5 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> HydroFacial equipment operations & organic peptide mask recipes</li>
+                <li class="flex items-center gap-2"><svg class="h-3.5 w-3.5 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Modern safe waxing, facial massage treatments, micro-exfoliation</li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-gray-100">
+              <a href="https://wa.me/923130319634?text=Hello%20Max%20Glamour!%20I%20am%20interested%20in%20enrolling%20in%20your%20Beauty%20Therapy%20Training." target="_blank" rel="noopener noreferrer" class="block text-center py-2.5 rounded-xl border border-[#B76E79]/20 text-xs font-semibold text-[#B76E79] hover:bg-[#B76E79] hover:text-white transition-all">
+                Inquire Enrollment Details
+              </a>
+            </div>
+          </div>
+
+          <!-- Course Card 3 -->
+          <div class="bg-white rounded-2xl border border-[#B76E79]/10 hover:border-[#B76E79]/30 transition-all shadow-md hover:shadow-xl p-6 relative flex flex-col justify-between">
+            <span class="absolute top-4 right-4 bg-[#B76E79]/10 text-[#B76E79] text-[9.5px] uppercase font-bold tracking-widest px-2 py-0.5 rounded">4 Weeks Training</span>
+            <div class="space-y-4">
+              <div class="h-12 w-12 rounded-xl bg-[#F8F4F2] flex items-center justify-center text-[#B76E79] text-xl font-bold font-serif border border-[#B76E79]/20">03</div>
+              <h3 class="font-serif text-lg font-bold text-[#2D2D2D] border-b border-gray-100 pb-2">Hair Styling Course</h3>
+              <p class="text-xs text-gray-400 font-medium">Design structural hairdos for high-profile clients.</p>
+              <ul class="space-y-2 text-xs text-gray-600">
+                <li class="flex items-center gap-2"><svg class="h-3.5 w-3.5 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Hollywood curls mapping, backcombing volume, buns, braided locks</li>
+                <li class="flex items-center gap-2"><svg class="h-3.5 w-3.5 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Hair dryer blow finishing, straight iron locks setting, chemical spray control</li>
+                <li class="flex items-center gap-2"><svg class="h-3.5 w-3.5 text-accent" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg> Security pins anchoring for heavy bridal dupattas</li>
+              </ul>
+            </div>
+            <div class="pt-6 mt-6 border-t border-gray-100">
+              <a href="https://wa.me/923130319634?text=Hello%20Max%20Glamour!%20I%20am%20interested%20in%20enrolling%20in%20your%20Hair%20Styling%20Course." target="_blank" rel="noopener noreferrer" class="block text-center py-2.5 rounded-xl border border-[#B76E79]/20 text-xs font-semibold text-[#B76E79] hover:bg-[#B76E79] hover:text-white transition-all">
+                Inquire Enrollment Details
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Academy Credentials & Career Development -->
+        <div class="mt-16 bg-white rounded-3xl border border-[#B76E79]/10 p-8 sm:p-12 shadow-sm grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 space-y-4">
+            <span class="inline-block px-3 py-1 bg-[#F8F4F2] text-[#B76E79] rounded-full text-[10px] uppercase font-bold tracking-widest border border-[#B76E79]/15">Professional Accreditation Path</span>
+            <h3 class="font-serif text-2xl font-bold text-[#2D2D2D]">Accredited Academic Certificate Programs & Professional Salon Launch Support</h3>
+            <p class="text-xs sm:text-sm text-gray-500 leading-relaxed">
+              Upon successful completion of any masterclass course at Max Glamour Beauty Academy, you receive a certified certificate proving your expert knowledge. Additionally, all graduates receive access to our Beauty Career Development program which offers workspace placement support, personal branding workshops, pricing/marketing theory, and startup guidelines to safely launch your private salon business.
+            </p>
+          </div>
+          <div class="lg:col-span-4 flex flex-col justify-center items-center p-6 bg-[#F8F4F2]/50 border border-[#B76E79]/5 rounded-2xl space-y-4 text-center">
+            <svg class="h-10 w-10 text-[#B76E79]" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14zm-4 6v-7.5l4-2.222"/></svg>
+            <div class="space-y-1">
+              <h4 class="font-serif text-base font-bold text-[#2D2D2D]">Enrollment Open Now</h4>
+              <p class="text-[11px] text-gray-500">Limited seats for upcoming batches on July 2026.</p>
+            </div>
+            <a href="https://wa.me/923130319634?text=Hello%20Max%20Glamour!%20I%20would%20like%20to%20enroll%20in%20one%20of%20your%20Accredited%20Courses." target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-full text-xs font-semibold btn-accent uppercase tracking-wider w-full text-center shadow-md">
+              Secure Academy Seat
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 7. WHY CHOOSE US -->
+    <section id="why-us" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto space-y-3 mb-16">
+          <span class="text-[#B76E79] text-xs font-semibold uppercase tracking-widest block">Why Customers Choose Max Glamour</span>
+          <h2 class="text-3xl sm:text-4xl font-serif text-[#2D2D2D] font-bold">Uncompromising Quality & Verified Hygiene</h2>
+          <div class="h-[1px] w-14 bg-[#B76E79] mx-auto mt-2"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Key 1 -->
+          <div class="p-6 border border-[#B76E79]/10 rounded-2xl hover:border-accent transition-colors space-y-4">
+            <div class="h-10 w-10 rounded-xl bg-cream flex items-center justify-center text-[#B76E79] font-serif font-bold text-center border border-[#B76E79]/25">★</div>
+            <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">233+ Regular Happy Reviews</h3>
+            <p class="text-xs text-gray-500 leading-relaxed">
+              Hyderabad's most verified salon. Active client ratings total 4.9 Stars on Google Maps, celebrating our service attentiveness and product honesty.
+            </p>
+          </div>
+
+          <!-- Key 2 -->
+          <div class="p-6 border border-[#B76E79]/10 rounded-2xl hover:border-accent transition-colors space-y-4">
+            <div class="h-10 w-10 rounded-xl bg-cream flex items-center justify-center text-[#B76E79] font-serif font-bold text-center border border-[#B76E79]/25">👤</div>
+            <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">Certified Professional Experts</h3>
+            <p class="text-xs text-gray-500 leading-relaxed">
+              Every aesthetician and makeup stylist is trained and experienced. We ensure consistent luxury execution and customized skin counseling.
+            </p>
+          </div>
+
+          <!-- Key 3 -->
+          <div class="p-6 border border-[#B76E79]/10 rounded-2xl hover:border-accent transition-colors space-y-4">
+            <div class="h-10 w-10 rounded-xl bg-cream flex items-center justify-center text-[#B76E79] font-serif font-bold text-center border border-[#B76E79]/25">💄</div>
+            <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">100% Original Premium Products Only</h3>
+            <p class="text-xs text-gray-500 leading-relaxed">
+              Zero compromises. We lock color, finish, and skin health using premium brands: MAC, Huda Beauty, Kryolan, Estee Lauder, NARS, and Olaplex.
+            </p>
+          </div>
+
+          <!-- Key 4 -->
+          <div class="p-6 border border-[#B76E79]/10 rounded-2xl hover:border-accent transition-colors space-y-4">
+            <div class="h-10 w-10 rounded-xl bg-cream flex items-center justify-center text-[#B76E79] font-serif font-bold text-center border border-[#B76E79]/25">⚕️</div>
+            <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">Hygienic Environment Guarantee</h3>
+            <p class="text-xs text-gray-500 leading-relaxed">
+              High hygiene standards. We implement UV sterilization chambers for active metal combs, disposable makeup sponges, and single-use facial napkins.
+            </p>
+          </div>
+
+          <!-- Key 5 -->
+          <div class="p-6 border border-[#B76E79]/10 rounded-2xl hover:border-accent transition-colors space-y-4">
+            <div class="h-10 w-10 rounded-xl bg-cream flex items-center justify-center text-[#B76E79] font-serif font-bold text-center border border-[#B76E79]/25">🎓</div>
+            <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">In-House Professional Training</h3>
+            <p class="text-xs text-gray-500 leading-relaxed">
+              As Hyderabad's premier academy, our trainers remain at the cutting edge of global beauty advancements, modernizing our core formulas constantly.
+            </p>
+          </div>
+
+          <!-- Key 6 -->
+          <div class="p-6 border border-[#B76E79]/10 rounded-2xl hover:border-accent transition-colors space-y-4">
+            <div class="h-10 w-10 rounded-xl bg-cream flex items-center justify-center text-[#B76E79] font-serif font-bold text-center border border-[#B76E79]/25">📍</div>
+            <h3 class="font-serif text-lg font-bold text-[#2D2D2D]">Hyderabad Core Prime Location</h3>
+            <p class="text-xs text-gray-500 leading-relaxed">
+              Perfect local accessibility. Located on a highly safe main road in Hyderabad. Secured separate space customized exclusively for modern women.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. PORTFOLIO GALLERY SECTION -->
+    <section id="gallery" class="py-20 bg-[#F8F4F2]/50 border-y border-[#B76E79]/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <nav class="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-6 mb-12">
+          <div class="space-y-3">
+            <span class="text-[#B76E79] text-xs font-semibold uppercase tracking-widest block">Live Visual Evidence</span>
+            <h2 class="text-3xl sm:text-4xl font-serif text-[#2D2D2D] font-bold">Max Glamour Work Portfolio</h2>
+            <div class="h-[1px] w-14 bg-[#B76E79] mt-2"></div>
+          </div>
+          <p class="text-xs text-gray-500 max-w-sm leading-relaxed">
+            Click on any of our works below to expand a full-size high-fidelity view and inspect makeup fine details, flawless lashes lock, or styling curves.
+          </p>
+        </nav>
+
+        <!-- Gallery Grid of Placeholders -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          
+          <!-- Work Item 1 (Bridal Makeup) -->
+          <!-- Replace with client's actual image after approval -->
+          <a href="#" class="group gallery-item block rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-transform bg-white border border-[#B76E79]/5">
+            <div class="zoom-img-container h-64 w-full">
+              <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Royal Wedding Bridal Makeup Glow" referrerPolicy="no-referrer">
+            </div>
+            <div class="p-4 flex justify-between items-center bg-white border-t border-gray-50">
+              <div>
+                <span class="text-[9.5px] uppercase tracking-widest text-[#B76E79] font-bold">Bridal Artistry</span>
+                <h3 class="font-serif text-sm font-semibold text-[#2D2D2D] mt-0.5">Classic Barat Bridal Makeover</h3>
+              </div>
+              <span class="text-xs text-[#B76E79] font-semibold border-b border-accent/20">Expand Work</span>
+            </div>
+          </a>
+
+          <!-- Work Item 2 (Celebrity Party Makeup) -->
+          <!-- Replace with client's actual image after approval -->
+          <a href="#" class="group gallery-item block rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-transform bg-white border border-[#B76E79]/5">
+            <div class="zoom-img-container h-64 w-full">
+              <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Luminous Shimmer Soft Glamour Makeup" referrerPolicy="no-referrer">
+            </div>
+            <div class="p-4 flex justify-between items-center bg-white border-t border-gray-50">
+              <div>
+                <span class="text-[9.5px] uppercase tracking-widest text-[#B76E79] font-bold">Party Glamour</span>
+                <h3 class="font-serif text-sm font-semibold text-[#2D2D2D] mt-0.5">Luminous Shimmer Glow Makeover</h3>
+              </div>
+              <span class="text-xs text-[#B76E79] font-semibold border-b border-accent/20">Expand Work</span>
+            </div>
+          </a>
+
+          <!-- Work Item 3 (Hair Styling Detail) -->
+          <!-- Replace with client's actual image after approval -->
+          <a href="#" class="group gallery-item block rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-transform bg-white border border-[#B76E79]/5">
+            <div class="zoom-img-container h-64 w-full">
+              <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Hollywood Bouncy Waves Styling Craft" referrerPolicy="no-referrer">
+            </div>
+            <div class="p-4 flex justify-between items-center bg-white border-t border-gray-50">
+              <div>
+                <span class="text-[9.5px] uppercase tracking-widest text-[#B76E79] font-bold">Hair Styling</span>
+                <h3 class="font-serif text-sm font-semibold text-[#2D2D2D] mt-0.5">bouncy curls Hollywood waves</h3>
+              </div>
+              <span class="text-xs text-[#B76E79] font-semibold border-b border-accent/20">Expand Work</span>
+            </div>
+          </a>
+
+          <!-- Work Item 4 (Skincare Facial Detail) -->
+          <!-- Replace with client's actual image after approval -->
+          <a href="#" class="group gallery-item block rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-transform bg-white border border-[#B76E79]/5">
+            <div class="zoom-img-container h-64 w-full">
+              <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Clinical Hydration Face Therapy Facial Session" referrerPolicy="no-referrer">
+            </div>
+            <div class="p-4 flex justify-between items-center bg-white border-t border-gray-50">
+              <div>
+                <span class="text-[9.5px] uppercase tracking-widest text-[#B76E79] font-bold">Skincare Treatments</span>
+                <h3 class="font-serif text-sm font-semibold text-[#2D2D2D] mt-0.5">Clinical HydraFacial Session</h3>
+              </div>
+              <span class="text-xs text-[#B76E79] font-semibold border-b border-accent/20">Expand Work</span>
+            </div>
+          </a>
+
+          <!-- Work Item 5 (Luxury Interior Design) -->
+          <!-- Replace with client's actual image after approval -->
+          <a href="#" class="group gallery-item block rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-transform bg-white border border-[#B76E79]/5">
+            <div class="zoom-img-container h-64 w-full">
+              <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Max Glamour Luxury beauty salon interior Hyderabad" referrerPolicy="no-referrer">
+            </div>
+            <div class="p-4 flex justify-between items-center bg-white border-t border-gray-50">
+              <div>
+                <span class="text-[9.5px] uppercase tracking-widest text-[#B76E79] font-bold">Interior & Setup</span>
+                <h3 class="font-serif text-sm font-semibold text-[#2D2D2D] mt-0.5">Prestige Salon Beauty Area</h3>
+              </div>
+              <span class="text-xs text-[#B76E79] font-semibold border-b border-accent/20">Expand Work</span>
+            </div>
+          </a>
+
+          <!-- Work Item 6 (Nail Detail) -->
+          <!-- Replace with client's actual image after approval -->
+          <a href="#" class="group gallery-item block rounded-2xl overflow-hidden shadow-sm hover:shadow-lg transition-transform bg-white border border-[#B76E79]/5">
+            <div class="zoom-img-container h-64 w-full">
+              <img src="https://images.unsplash.com/photo-1604654894610-df4906b241af?q=80&w=600&auto=format&fit=crop" class="w-full h-full object-cover zoom-img" alt="Classic French Hand Mani Cure" referrerPolicy="no-referrer">
+            </div>
+            <div class="p-4 flex justify-between items-center bg-white border-t border-gray-50">
+              <div>
+                <span class="text-[9.5px] uppercase tracking-widest text-[#B76E79] font-bold">Hands & Feet</span>
+                <h3 class="font-serif text-sm font-semibold text-[#2D2D2D] mt-0.5">Paraffin Warm French Mani Cure</h3>
+              </div>
+              <span class="text-xs text-[#B76E79] font-semibold border-b border-accent/20">Expand Work</span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. TESTIMONIALS SECTION -->
+    <section id="testimonials" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center max-w-2xl mx-auto space-y-3 mb-12">
+          <span class="text-[#B76E79] text-xs font-semibold uppercase tracking-widest block">Accolades & client Stories</span>
+          <h2 class="text-3xl sm:text-4xl font-serif text-[#2D2D2D] font-bold">What Our Beloved Clients Say</h2>
+          <div class="h-[1px] w-14 bg-[#B76E79] mx-auto mt-2"></div>
+        </div>
+
+        <!-- Interactive Slider Area -->
+        <div class="max-w-4xl mx-auto relative px-6 md:px-12">
+          
+          <!-- Slide Container -->
+          <div id="testimonial-slider-container" class="relative overflow-hidden min-h-[220px]">
+            
+            <!-- Slide 1 -->
+            <div class="testimonial-slide opacity-100 transition-opacity duration-300 space-y-6 text-center">
+              <p class="font-serif text-lg sm:text-xl md:text-2xl italic leading-relaxed text-gray-600">
+                "Max Glamour completed my wedding makeup makeover in Hyderabad and it was absolutely magnificent! The waterproof lock remained pristine despite the tears and summer heat. My hair updo didn't budge once. 10/10 recommendation!"
+              </p>
+              <div class="flex flex-col items-center justify-center space-y-1.5">
+                <div class="h-10 w-10 rounded-full bg-[#E8CFCF] flex items-center justify-center text-white font-bold text-xs uppercase shadow-sm">SM</div>
+                <h4 class="font-serif text-sm font-bold text-[#2D2D2D]">Sana Malik</h4>
+                <p class="text-[10px] uppercase text-gray-400 tracking-wider font-semibold">Bridal Client, Hyderabad</p>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide hidden opacity-100 transition-opacity duration-300 space-y-6 text-center">
+              <p class="font-serif text-lg sm:text-xl md:text-2xl italic leading-relaxed text-gray-600">
+                "I enrolled in the Professional Makeup Course and it was life-changing. The senior makeup instructors teach with perfect precision and detail. I received support to launch my own commercial salon! Highly certified and structured academy."
+              </p>
+              <div class="flex flex-col items-center justify-center space-y-1.5">
+                <div class="h-10 w-10 rounded-full bg-[#B76E79]/50 flex items-center justify-center text-white font-bold text-xs uppercase shadow-sm">AH</div>
+                <h4 class="font-serif text-sm font-bold text-[#2D2D2D]">Anum Hyderabad</h4>
+                <p class="text-[10px] uppercase text-gray-400 tracking-wider font-semibold">Academy Graduate, Sindh</p>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide hidden opacity-100 transition-opacity duration-300 space-y-6 text-center">
+              <p class="font-serif text-lg sm:text-xl md:text-2xl italic leading-relaxed text-gray-600">
+                "The HydraFacial here is an institutional masterpiece! My skin has never felt this velvety soft or bright. The UV sterilization on tools and clinical skin diagnostics gives me massive comfort. Highly clean and modern beauty sanctuary."
+              </p>
+              <div class="flex flex-col items-center justify-center space-y-1.5">
+                <div class="h-10 w-10 rounded-full bg-[#E8CFCF] flex items-center justify-center text-white font-bold text-xs uppercase shadow-sm">ZR</div>
+                <h4 class="font-serif text-sm font-bold text-[#2D2D2D]">Zainab Riaz</h4>
+                <p class="text-[10px] uppercase text-gray-400 tracking-wider font-semibold">Regular Skin Client, Hyderabad</p>
+              </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="testimonial-slide hidden opacity-100 transition-opacity duration-300 space-y-6 text-center">
+              <p class="font-serif text-lg sm:text-xl md:text-2xl italic leading-relaxed text-gray-600">
+                "I did a Keratin Hair Protein treatment here and my hair is totally frizz-free! The styling team explained the science behind chemical locks perfectly. They only use 100% original Olaplex and L'Oreal products."
+              </p>
+              <div class="flex flex-col items-center justify-center space-y-1.5">
+                <div class="h-10 w-10 rounded-full bg-[#B76E79]/55 flex items-center justify-center text-white font-bold text-xs uppercase shadow-sm">FS</div>
+                <h4 class="font-serif text-sm font-bold text-[#2D2D2D]">Fatima Sheikh</h4>
+                <p class="text-[10px] uppercase text-gray-400 tracking-wider font-semibold">Regular Hair Client</p>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Slider Controls -->
+          <button id="testimonial-prev" class="absolute top-1/2 -left-4 sm:-left-8 -translate-y-1/2 p-2 bg-[#F8F4F2] border border-[#B76E79]/10 rounded-full text-[#B76E79] hover:bg-accent hover:text-white transition-colors cursor-pointer" aria-label="Previous Slide">
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+          </button>
+          <button id="testimonial-next" class="absolute top-1/2 -right-4 sm:-right-8 -translate-y-1/2 p-2 bg-[#F8F4F2] border border-[#B76E79]/10 rounded-full text-[#B76E79] hover:bg-accent hover:text-white transition-colors cursor-pointer" aria-label="Next Slide">
+            <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+          </button>
+
+          <!-- Slider Indicator Dots -->
+          <div id="slider-dots" class="flex justify-center items-center gap-2 mt-6"></div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. INTERACTIVE BEAUTY CONSULTATION CENTER (AI ADVISOR) -->
+    <section id="consultation" class="py-20 bg-[#F8F4F2]/50 border-t border-b border-[#B76E79]/15">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="text-center space-y-3 mb-10">
+          <span class="text-[#B76E79] text-xs font-semibold uppercase tracking-widest block">Interactive Beauty Quiz</span>
+          <h2 class="text-3xl font-serif text-[#2D2D2D] font-bold">Discover Your Signature Beauty Treatment</h2>
+          <p class="text-xs sm:text-sm text-gray-500 max-w-lg mx-auto">
+            Take our 1-minute personalized beauty questionnaire. Our algorithm calculates your skin, hair, or training requirements to recommend the ultimate premium treatments.
+          </p>
+        </div>
+
+        <form id="consultation-quiz" class="bg-white border border-[#B76E79]/15 rounded-3xl p-6 sm:p-10 shadow-sm space-y-8">
+          
+          <!-- Question 1: Goals -->
+          <div class="space-y-3.5">
+            <span class="text-xs uppercase tracking-wider text-gray-400 font-semibold block">01. What is your primary beauty goal?</span>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+              <label class="border border-gray-100 rounded-xl p-4 flex items-center gap-3 cursor-pointer hover:bg-[#F8F4F2]/60 transition-colors">
+                <input type="radio" name="concern" value="bridal" checked class="form-radio text-accent focus:ring-accent h-4 w-4">
+                <span class="text-xs text-[#2D2D2D] font-medium">Bridal/Wedding Prep</span>
+              </label>
+              <label class="border border-gray-100 rounded-xl p-4 flex items-center gap-3 cursor-pointer hover:bg-[#F8F4F2]/60 transition-colors">
+                <input type="radio" name="concern" value="skincare" class="form-radio text-accent focus:ring-accent h-4 w-4">
+                <span class="text-xs text-[#2D2D2D] font-medium">Clear Skin / Hydration</span>
+              </label>
+              <label class="border border-gray-100 rounded-xl p-4 flex items-center gap-3 cursor-pointer hover:bg-[#F8F4F2]/60 transition-colors">
+                <input type="radio" name="concern" value="hair" class="form-radio text-accent focus:ring-accent h-4 w-4">
+                <span class="text-xs text-[#2D2D2D] font-medium">Hair Botox / Repair</span>
+              </label>
+              <label class="border border-gray-100 rounded-xl p-4 flex items-center gap-3 cursor-pointer hover:bg-[#F8F4F2]/60 transition-colors">
+                <input type="radio" name="concern" value="party" class="form-radio text-accent focus:ring-accent h-4 w-4">
+                <span class="text-xs text-[#2D2D2D] font-medium">Party Makeup & Waves</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Question 2: Condition -->
+          <div class="space-y-3.5">
+            <span class="text-xs uppercase tracking-wider text-gray-400 font-semibold block">02. Describe your skin or hair type:</span>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+              <label class="border border-gray-100 rounded-xl p-4 flex items-center gap-3 cursor-pointer hover:bg-[#F8F4F2]/60 transition-colors">
+                <input type="radio" name="subtype" value="dry" checked class="form-radio text-accent focus:ring-accent h-4 w-4">
+                <span class="text-xs text-[#2D2D2D] font-medium">Dry, Frizzy or Damaged</span>
+              </label>
+              <label class="border border-gray-100 rounded-xl p-4 flex items-center gap-3 cursor-pointer hover:bg-[#F8F4F2]/60 transition-colors">
+                <input type="radio" name="subtype" value="oily" class="form-radio text-accent focus:ring-accent h-4 w-4">
+                <span class="text-xs text-[#2D2D2D] font-medium">Oily or Acne Prone</span>
+              </label>
+              <label class="border border-gray-100 rounded-xl p-4 flex items-center gap-3 cursor-pointer hover:bg-[#F8F4F2]/60 transition-colors">
+                <input type="radio" name="subtype" value="normal" class="form-radio text-accent focus:ring-accent h-4 w-4">
+                <span class="text-xs text-[#2D2D2D] font-medium">Sensitive / Standard pH</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Question 3: Training Interest -->
+          <div class="space-y-3.5">
+            <span class="text-xs uppercase tracking-wider text-gray-400 font-semibold block">03. Are you interested in professional academy training or self-grooming?</span>
+            <div class="flex gap-6">
+              <label class="flex items-center gap-2 cursor-pointer text-xs">
+                <input type="radio" name="training" value="yes" checked class="form-radio text-accent"> Yes, I would love to explore beauty courses
+              </label>
+              <label class="flex items-center gap-2 cursor-pointer text-xs">
+                <input type="radio" name="training" value="no" class="form-radio text-accent"> No, salon appointments only
+              </label>
+            </div>
+          </div>
+
+          <!-- Submit Action Button -->
+          <div class="text-center pt-2">
+            <button type="submit" class="px-8 py-3.5 rounded-full text-xs font-semibold btn-accent uppercase tracking-widest cursor-pointer shadow-lg shadow-[#B76E79]/15">
+              Calculate Recommendation
+            </button>
+          </div>
+        </form>
+
+        <!-- Result Section (Animated Open) -->
+        <div id="quiz-result" class="hidden mt-8 bg-white border border-[#B76E79]/20 rounded-3xl p-6 sm:p-8 shadow-xl space-y-4">
+          <div class="flex items-center gap-2 text-xs uppercase tracking-widest text-[#B76E79] font-bold">
+            <span>✨</span> Recommended Beauty Therapy Package
+          </div>
+          <h3 id="rec-title" class="font-serif text-2xl font-bold text-[#2D2D2D] leading-tight mt-1">Package Loading...</h3>
+          <p id="rec-desc" class="text-xs sm:text-sm text-gray-600 leading-relaxed">Specific package description will populate dynamically based on questionnaire selection.</p>
+          <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 pt-4 border-t border-gray-100">
+            <span id="rec-price" class="text-xs uppercase tracking-wider font-bold text-[#B76E79] bg-[#F8F4F2] px-3.5 py-1.5 rounded-full">Investment: RS. --</span>
+            <a id="rec-book" href="https://wa.me/923130319634" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-full text-xs font-bold btn-accent uppercase tracking-wider flex items-center justify-center gap-2 self-stretch sm:self-auto text-center">
+              Book Package via WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- 11. CONTACT & BOOKING FORM SECTION -->
+    <section id="contact" class="py-20 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-stretch">
+          
+          <!-- Column 1: Info & Map Placeholder (5 Cols) -->
+          <div class="lg:col-span-5 flex flex-col justify-between space-y-8">
+            <div class="space-y-4">
+              <span class="text-[#B76E79] text-xs font-semibold uppercase tracking-widest block">Contact & Connect</span>
+              <h2 class="text-3xl sm:text-4xl font-serif text-[#2D2D2D] font-bold">Plan Your Visit</h2>
+              <div class="h-[1px] w-14 bg-[#B76E79] mt-2"></div>
+              <p class="text-xs text-gray-500 leading-relaxed">
+                Max Glamour Beauty Salon & Training Centre is located centrally in Hyderabad, Sindh. We welcome calls, immediate WhatsApp reservations, or personal walk-ins for educational consultations.
+              </p>
+            </div>
+
+            <!-- Detailed contacts list representing business facts -->
+            <div class="space-y-4 text-xs sm:text-sm text-gray-600">
+              <div class="flex items-start gap-3">
+                <span class="p-2 bg-[#F8F4F2] text-[#B76E79] rounded-lg mt-0.5 font-bold">📍</span>
+                <div>
+                  <h4 class="font-bold text-[#2D2D2D]">Prestige Location Address</h4>
+                  <p class="text-xs text-gray-500 mt-0.5">Hyderabad, Sindh, Pakistan</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <span class="p-2 bg-[#F8F4F2] text-[#B76E79] rounded-lg mt-0.5 font-bold">📞</span>
+                <div>
+                  <h4 class="font-bold text-[#2D2D2D]">Call Directly Now</h4>
+                  <p class="text-xs text-gray-500 mt-0.5">+92 313 0319634</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-4">
+                <span class="p-2 bg-[#F8F4F2] text-[#B76E79] rounded-lg mt-0.5 font-bold">💬</span>
+                <div>
+                  <h4 class="font-bold text-[#2D2D2D]">WhatsApp Booking desk</h4>
+                  <p class="text-xs text-gray-500 mt-0.5">+92 313 0319634 (Free 24hr response)</p>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-3">
+                <span class="p-2 bg-[#F8F4F2] text-[#B76E79] rounded-lg mt-0.5 font-bold">⏰</span>
+                <div>
+                  <h4 class="font-bold text-[#2D2D2D]">Salon & Academy Operating Hours</h4>
+                  <p class="text-xs text-gray-500 mt-0.5">Tuesday - Sunday: 11:00 AM - 9:00 PM</p>
+                  <p class="text-[10px] text-rose-500 font-semibold uppercase tracking-wider mt-0.5">Monday: Closed for Sanitization</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Direct Quick Call & Chat Action buttons -->
+            <div class="grid grid-cols-2 gap-4">
+              <a href="tel:+923130319634" class="px-5 py-3 rounded-full text-center text-xs font-bold uppercase tracking-wider btn-secondary border-gray-300">
+                Call Now Directly
+              </a>
+              <a href="https://wa.me/923130319634?text=Hello%20Max%20Glamour!%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-full text-center text-xs font-bold uppercase tracking-wider bg-emerald-500 hvr:bg-emerald-600 text-white flex items-center justify-center gap-1.5 shadow-md shadow-emerald-500/10 border border-emerald-500 hover:bg-emerald-600">
+                WhatsApp Chat
+              </a>
+            </div>
+
+            <!-- Google Maps Embed Placeholder Frame -->
+            <div class="map-container relative rounded-2xl overflow-hidden h-48 w-full bg-cream">
+              <!-- Using standard premium static style map imagery as mock coordinate locator -->
+              <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d115291.81523456381!2d68.30720445698377!3d25.37561491873099!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x394c70f900d8cc85%3A0xebe775e54d896919!2sHyderabad%2C%20Sindh%2C%20Pakistan!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s" 
+                class="absolute inset-0 h-full w-full border-0 grayscale hover:grayscale-0 transition-all duration-500" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Max Glamour Salon map coordinates in Hyderabad">
+              </iframe>
+              <div class="absolute bottom-3 right-3">
+                <a href="https://maps.google.com/?q=Hyderabad,+Sindh,+Pakistan" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded bg-white text-[10px] uppercase font-bold tracking-widest text-[#2D2D2D] shadow-md border hover:border-accent flex items-center gap-1">
+                  Directions ↗
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Column 2: Appointment Form Creator (7 Cols) -->
+          <div class="lg:col-span-7 bg-[#F8F4F2]/50 border border-[#B76E79]/15 rounded-3xl p-6 sm:p-10 flex flex-col justify-between">
+            <div class="space-y-4">
+              <h3 class="font-serif text-2xl font-bold text-[#2D2D2D]">Instant Appointment Request</h3>
+              <p class="text-xs text-gray-500 leading-relaxed">
+                Ensure your signature slot. Complete your specific requests below and click submit. Our platform automatically processes your form entries to form a WhatsApp reservation inquiry format.
+              </p>
+            </div>
+
+            <form id="booking-form" class="mt-8 space-y-5">
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="space-y-1.5">
+                  <label for="booking-name" class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block">Your Name *</label>
+                  <input type="text" id="booking-name" required placeholder="Enter sana malik" class="w-full text-xs rounded-xl border border-gray-200 px-4 py-3 bg-white focus:outline-none focus:border-accent">
+                </div>
+                <div class="space-y-1.5">
+                  <label for="booking-phone" class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block">Phone/WhatsApp *</label>
+                  <input type="tel" id="booking-phone" required placeholder="e.g. 03130319634" class="w-full text-xs rounded-xl border border-gray-200 px-4 py-3 bg-white focus:outline-none focus:border-accent">
+                </div>
+              </div>
+
+              <div class="space-y-1.5">
+                <label for="booking-service" class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block">Select Luxury Treatment *</label>
+                <select id="booking-service" required class="w-full text-xs rounded-xl border border-gray-200 px-4 py-3 bg-white focus:outline-none focus:border-accent">
+                  <option value="bridal">Royal Bridal Makeup Transformation</option>
+                  <option value="party">Signature Party Makeup & Wave Styling</option>
+                  <option value="hair">Olaplex & Velvet Hair Botox Repair</option>
+                  <option value="coloring">Couture Balayage & Highlight Artistry</option>
+                  <option value="hydrafacial">Supreme 7-Step Clinical HydraFacial</option>
+                  <option value="whitening">Organic Botanical Whitening Treatment</option>
+                  <option value="nails">Paraffin Therapy Manicure & Pedicure</option>
+                  <option value="academy_makeup">Academy: Professional Makeup Masterclass</option>
+                  <option value="academy_therapy">Academy: Professional Cosmetics & Beauty Therapy</option>
+                </select>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="space-y-1.5">
+                  <label for="booking-date" class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block">Preferred Date *</label>
+                  <input type="date" id="booking-date" required class="w-full text-xs rounded-xl border border-gray-200 px-4 py-3 bg-white focus:outline-none focus:border-accent">
+                </div>
+                <div class="space-y-1.5">
+                  <label for="booking-time" class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block">Preferred Time Slot *</label>
+                  <input type="time" id="booking-time" required class="w-full text-xs rounded-xl border border-gray-200 px-4 py-3 bg-white focus:outline-none focus:border-accent">
+                </div>
+              </div>
+
+              <div class="space-y-1.5">
+                <label for="booking-notes" class="text-[10px] uppercase tracking-widest text-gray-500 font-bold block">Additional Personal Notes (Optional)</label>
+                <textarea id="booking-notes" rows="3" placeholder="Let us know any custom instructions, bridal color matching, or beauty academy inquiries." class="w-full text-xs rounded-xl border border-gray-200 px-4 py-3 bg-white focus:outline-none focus:border-accent resize-none"></textarea>
+              </div>
+
+              <div class="pt-2">
+                <button type="submit" class="w-full py-3.5 rounded-xl text-xs font-semibold btn-accent uppercase tracking-widest shadow-lg shadow-[#B76E79]/10 cursor-pointer">
+                  Submit & Book via WhatsApp
+                </button>
+                <p class="text-[9.5px] text-gray-400 text-center mt-2">
+                  * Submission automatically opens your WhatsApp app with a custom pre-filled message block.
+                </p>
+              </div>
+
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. FLOATING DEMO NOTICE & ORIGINAL PORTABILITY EXPORTER -->
+    <div class="bg-[#F8F4F2] border-t border-[#B76E79]/10 py-6 px-4">
+      <div class="max-w-4xl mx-auto text-center space-y-3">
+        <span class="inline-block px-2.5 py-0.5 bg-[#B76E79]/15 text-[#B76E79] text-[9px] uppercase font-bold tracking-widest rounded">Developer Presentation Mode</span>
+        <h4 class="font-serif text-sm font-semibold text-[#2D2D2D]">Client Concept Demo Notice</h4>
+        <p class="text-xs text-gray-400 max-w-xl mx-auto leading-relaxed">
+          This beauty salon landing page represents a stunning premium design blueprint. Client managers can easily customize prices, services, and replace all Unsplash/Pexels photos with actual salon assets using pure HTML/CSS edit keys.
+        </p>
+      </div>
+    </div>
+
+    <!-- 13. LUXURY FOOTER -->
+    <footer class="bg-[#2D2D2D] text-[#F8F4F2] pt-16 pb-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-12 border-b border-white/5">
+          
+          <!-- Brand Column -->
+          <div class="lg:col-span-4 space-y-4">
+            <h3 class="font-serif text-xl font-bold tracking-wider text-white uppercase leading-none">Max Glamour</h3>
+            <span class="text-[9px] uppercase tracking-[0.2em] text-gray-400 block font-light">Beauty Salon & Training Centre</span>
+            <p class="text-xs text-gray-400 leading-relaxed max-w-xs pt-1">
+              accoustically clean, standard-setting medical aesthetics and accredited career launch services in Hyderabad, Pakistan.
+            </p>
+            <div class="flex items-center gap-3 pt-2">
+              <a href="https://wa.me/923130319634" target="_blank" rel="noopener noreferrer" class="p-2 border border-white/10 rounded-full hover:border-[#B76E79] hover:bg-[#B76E79]/10 text-[#B76E79] transition-colors" aria-label="Facebook Link">
+                <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+              </a>
+              <a href="https://wa.me/923130319634" target="_blank" rel="noopener noreferrer" class="p-2 border border-white/10 rounded-full hover:border-[#B76E79] hover:bg-[#B76E79]/10 text-[#B76E79] transition-colors" aria-label="Instagram Link">
+                <svg class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 9a2 2 0 012-2h.93a2 2 0 001.664-.89l.812-1.22A2 2 0 0110.07 4h3.86a2 2 0 011.664.89l.812 1.22A2 2 0 0018.07 7H19a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2V9z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 13a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              </a>
+              <a href="https://wa.me/923130319634" target="_blank" rel="noopener noreferrer" class="p-2 border border-white/10 rounded-full hover:border-[#B76E79] hover:bg-[#B76E79]/10 text-[#B76E79] transition-colors" aria-label="WhatsApp Link">
+                <svg class="h-4 w-4 fill-emerald-500" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.513 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.724-1.455L0 24zm6.59-4.846c1.6.95 3.1 1.452 4.677 1.453 5.385.002 9.765-4.379 9.768-9.769.002-2.613-1.015-5.068-2.862-6.916C16.386 2.074 13.938 1.055 11.998 1.055a9.76 9.76 0 0 0-9.762 9.77c-.001 1.637.428 3.232 1.246 4.646L2.481 21.5l6.166-1.617zM17.7 14.86c-.31-.155-1.83-.9-2.11-.998-.28-.1-.484-.154-.69.155-.2.31-.79.998-.97 1.201-.18.2-.36.227-.67.072-1.04-.52-1.74-.92-2.42-2.1-.18-.31.18-.288.514-.954.057-.11.026-.206-.013-.284-.04-.078-.39-.938-.532-1.282-.14-.338-.282-.292-.39-.292-.1-.005-.21-.005-.32-.005-.11 0-.294.04-.447.206-.154.165-.588.574-.588 1.402 0 .828.6 1.622.684 1.737.083.115 1.185 1.81 2.87 2.535.4.173.715.276.96.353.402.128.767.11 1.055.067.32-.048.995-.407 1.135-.8.14-.393.14-.73.1-.8-.04-.07-.16-.113-.47-.27z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Navigation Link Column -->
+          <div class="lg:col-span-2 space-y-3.5">
+            <h4 class="text-xs uppercase font-bold tracking-widest text-white border-l-2 border-[#B76E79] pl-2">Navigation</h4>
+            <ul class="space-y-2 text-xs text-gray-400">
+              <li><a href="#about" class="hover:text-[#B76E79] transition-colors">About Story</a></li>
+              <li><a href="#services" class="hover:text-[#B76E79] transition-colors">Salon Treatments</a></li>
+              <li><a href="#academy" class="hover:text-[#B76E79] transition-colors">Academy Classes</a></li>
+              <li><a href="#why-us" class="hover:text-[#B76E79] transition-colors">Why Choose Us</a></li>
+              <li><a href="#gallery" class="hover:text-[#B76E79] transition-colors">Works Gallery</a></li>
+            </ul>
+          </div>
+
+          <!-- Services Categories Link Column -->
+          <div class="lg:col-span-3 space-y-3.5">
+            <h4 class="text-xs uppercase font-bold tracking-widest text-white border-l-2 border-[#B76E79] pl-2">Glamour Services</h4>
+            <ul class="space-y-2 text-xs text-gray-400">
+              <li><a href="#services" class="hover:text-[#B76E79] transition-colors">Royal Bridal Makeover</a></li>
+              <li><a href="#services" class="hover:text-[#B76E79] transition-colors">Signature Party Glow Makeup</a></li>
+              <li><a href="#services" class="hover:text-[#B76E79] transition-colors">Brazilian Keratin Repair Care</a></li>
+              <li><a href="#services" class="hover:text-[#B76E79] transition-colors">7-Step Clinical HydraFacial</a></li>
+              <li><a href="#services" class="hover:text-[#B76E79] transition-colors">French Nails Paraffin Therapy</a></li>
+            </ul>
+          </div>
+
+          <!-- Academies Link Column -->
+          <div class="lg:col-span-3 space-y-3.5">
+            <h4 class="text-xs uppercase font-bold tracking-widest text-white border-l-2 border-[#B76E79] pl-2">Aesthetic Institute</h4>
+            <ul class="space-y-2 text-xs text-gray-400">
+              <li><a href="#academy" class="hover:text-[#B76E79] transition-colors">makeup Artistry Masterclass</a></li>
+              <li><a href="#academy" class="hover:text-[#B76E79] transition-colors">Beauty Therapy Certification</a></li>
+              <li><a href="#academy" class="hover:text-[#B76E79] transition-colors">Accredited Hair Styling</a></li>
+              <li><a href="#academy" class="hover:text-[#B76E79] transition-colors">Startup Launch Support</a></li>
+              <li><a href="#contact" class="hover:text-[#B76E79] transition-colors">Corporate Admissions</a></li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-center">
+          <p class="text-[11px] text-gray-400">
+            &copy; 2026 Max Glamour Beauty Salon & Training Centre. Sindh, Pakistan. All Rights Reserved.
+          </p>
+          <p class="text-[11px] text-gray-500">
+            Premium Beauty Concept Demo Presentation
+          </p>
+        </div>
+
+      </div>
+    </footer>
+
+    <!-- 14. LUXURY PORTFOLIO LIGHTBOX MODAL -->
+    <div id="lightboxModal" class="fixed inset-0 z-50 bg-black/95 backdrop-blur-sm justify-center items-center p-4 hidden opacity-0 transition-all duration-300">
+      
+      <!-- Close Button -->
+      <button id="lightboxClose" class="absolute top-6 right-6 text-white hover:text-[#B76E79] transition-colors p-2 cursor-pointer" aria-label="Close Lightbox">
+        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+      </button>
+
+      <!-- Prev button -->
+      <button id="lightboxPrev" class="absolute left-4 top-1/2 -translate-y-1/2 text-white hover:text-[#B76E79] transition-colors p-2 cursor-pointer" aria-label="Previous Image">
+        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" /></svg>
+      </button>
+
+      <!-- Image display container -->
+      <div class="max-w-4xl max-h-[80vh] flex flex-col items-center justify-center space-y-4">
+        <img id="lightboxImg" src="" class="max-w-full max-h-[70vh] object-contain rounded-xl opacity-100 transition-opacity duration-200 shadow-2xl" alt="Enlarged Portfolio Detail">
+        <div id="lightboxCaption" class="text-center text-white px-4">Caption</div>
+      </div>
+
+      <!-- Next button -->
+      <button id="lightboxNext" class="absolute right-4 top-1/2 -translate-y-1/2 text-white hover:text-[#B76E79] transition-colors p-2 cursor-pointer" aria-label="Next Image">
+        <svg class="h-10 w-10" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" /></svg>
+      </button>
+
+    </div>
+
+    <!-- Main Entry Interactivity Script -->
+    <script type="module" src="/script.js"></script>
+  </body>
+</html>
