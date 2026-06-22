@@ -174,7 +174,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const title = item.querySelector("h3")?.textContent || "Salon Portfolio Image";
     const category = item.querySelector("span")?.textContent || "Service Work";
     galleryImagesData.push({
-      src: img.src,
+      src: img ? img.src : "",
       title: title,
       category: category
     });
@@ -187,9 +187,32 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   const openLightbox = () => {
-    if (!lightboxModal || !lightboxImg) return;
+    if (!lightboxModal) return;
     const currentItem = galleryImagesData[activeGalleryIndex];
-    lightboxImg.src = currentItem.src;
+    if (lightboxImg) {
+      if (currentItem.src) {
+        lightboxImg.src = currentItem.src;
+        lightboxImg.style.display = "block";
+        const placeholderDiv = document.getElementById("lightbox-placeholder");
+        if (placeholderDiv) placeholderDiv.remove();
+      } else {
+        lightboxImg.style.display = "none";
+        let placeholderDiv = document.getElementById("lightbox-placeholder");
+        if (!placeholderDiv) {
+          placeholderDiv = document.createElement("div");
+          placeholderDiv.id = "lightbox-placeholder";
+          placeholderDiv.className = "w-[400px] max-w-full aspect-square flex flex-col items-center justify-center bg-gradient-to-tr from-[#F8F4F2] to-white p-8 rounded-xl text-center border border-[#B76E79]/20 relative overflow-hidden select-none mx-auto";
+          lightboxImg.parentNode.insertBefore(placeholderDiv, lightboxImg);
+        }
+        placeholderDiv.innerHTML = `
+          <div class="absolute inset-4 border border-[#B76E79]/10 pointer-events-none"></div>
+          <div class="h-14 w-14 rounded-full border border-[#B76E79]/30 flex items-center justify-center text-[#B76E79] font-serif italic text-xl bg-white mx-auto shadow-sm">M</div>
+          <h4 class="font-serif text-[#2D2D2D]/90 text-lg font-bold tracking-wide mt-4">${currentItem.title}</h4>
+          <p class="text-[10px] uppercase tracking-[0.25em] text-[#B76E79] font-semibold mt-1">${currentItem.category}</p>
+          <span class="text-xs text-gray-400 mt-4 leading-relaxed block max-w-xs mx-auto">Premium concept presentation frame. This workspace is fully responsive and ready for your actual photos.</span>
+        `;
+      }
+    }
     if (lightboxCaption) {
       lightboxCaption.innerHTML = `<span class="text-xs uppercase tracking-widest text-[#B76E79]">${currentItem.category}</span><h4 class="font-serif text-lg font-semibold mt-1 text-white">${currentItem.title}</h4>`;
     }
@@ -205,6 +228,8 @@ document.addEventListener("DOMContentLoaded", () => {
       lightboxModal.classList.remove("flex", "opacity-100");
       lightboxModal.classList.add("hidden");
       document.body.classList.remove("overflow-hidden");
+      const placeholderDiv = document.getElementById("lightbox-placeholder");
+      if (placeholderDiv) placeholderDiv.remove();
     }, 200);
   };
 
@@ -214,7 +239,28 @@ document.addEventListener("DOMContentLoaded", () => {
       lightboxImg.classList.add("opacity-40");
       setTimeout(() => {
         const item = galleryImagesData[activeGalleryIndex];
-        lightboxImg.src = item.src;
+        if (item.src) {
+          lightboxImg.src = item.src;
+          lightboxImg.style.display = "block";
+          const placeholderDiv = document.getElementById("lightbox-placeholder");
+          if (placeholderDiv) placeholderDiv.remove();
+        } else {
+          lightboxImg.style.display = "none";
+          let placeholderDiv = document.getElementById("lightbox-placeholder");
+          if (!placeholderDiv) {
+            placeholderDiv = document.createElement("div");
+            placeholderDiv.id = "lightbox-placeholder";
+            placeholderDiv.className = "w-[400px] max-w-full aspect-square flex flex-col items-center justify-center bg-gradient-to-tr from-[#F8F4F2] to-white p-8 rounded-xl text-center border border-[#B76E79]/20 relative overflow-hidden select-none mx-auto";
+            lightboxImg.parentNode.insertBefore(placeholderDiv, lightboxImg);
+          }
+          placeholderDiv.innerHTML = `
+            <div class="absolute inset-4 border border-[#B76E79]/10 pointer-events-none"></div>
+            <div class="h-14 w-14 rounded-full border border-[#B76E79]/30 flex items-center justify-center text-[#B76E79] font-serif italic text-xl bg-white mx-auto shadow-sm">M</div>
+            <h4 class="font-serif text-[#2D2D2D]/90 text-lg font-bold tracking-wide mt-4">${item.title}</h4>
+            <p class="text-[10px] uppercase tracking-[0.25em] text-[#B76E79] font-semibold mt-1">${item.category}</p>
+            <span class="text-xs text-gray-400 mt-4 leading-relaxed block max-w-xs mx-auto">Premium concept presentation frame. This workspace is fully responsive and ready for your actual photos.</span>
+          `;
+        }
         if (lightboxCaption) {
           lightboxCaption.innerHTML = `<span class="text-xs uppercase tracking-widest text-[#B76E79]">${item.category}</span><h4 class="font-serif text-lg font-semibold mt-1 text-white">${item.title}</h4>`;
         }
